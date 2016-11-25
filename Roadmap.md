@@ -37,19 +37,11 @@
 * [#156](https://github.com/sky-uk/api-explorer/issues/156) - Option to not follow redirects 
 * [#114](https://github.com/sky-uk/api-explorer/issues/114) - Values for Accept headers should be configurable by API 
 * [#83](https://github.com/sky-uk/api-explorer/issues/83) - Fix tests 
-
-## Bug 
-
-* [#51](https://github.com/sky-uk/api-explorer/issues/51) - Remove support for url spec in querystring 
-
-# 0.2.8
-
-## Enhancement 
-
 * [#143](https://github.com/sky-uk/api-explorer/issues/143) - Missing badges for HEAD, OPTIONS and PATCH 
 
 ## Bug 
 
+* [#51](https://github.com/sky-uk/api-explorer/issues/51) - Remove support for url spec in querystring 
 * [#144](https://github.com/sky-uk/api-explorer/issues/144) - Should warn instead of fail when a spec is not available 
 * [#102](https://github.com/sky-uk/api-explorer/issues/102) - Loader halts if invalid url is provided 
 
